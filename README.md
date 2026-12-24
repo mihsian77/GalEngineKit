@@ -377,8 +377,8 @@ GalEngineKit/
 │   └── artemis.json
 ├── schemas/                     # JSON Schema
 ├── tools/                       # 工具脚本
-├── docs/                        # 文档
-│   └── specs/launcher.md        # 启动器规格文档
+├── docs/                        # 实现约束说明
+│   └── clean-room-policy.md
 ├── .github/workflows/ci.yml     # CI 构建
 ├── THIRD_PARTY_NOTICES.md       # 第三方声明
 ├── CONTRIBUTING.md              # 贡献指南
